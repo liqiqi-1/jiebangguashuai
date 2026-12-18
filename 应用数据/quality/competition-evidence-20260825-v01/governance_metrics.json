@@ -1,0 +1,53 @@
+{
+  "suite": "competition-evidence-20260825-v01",
+  "generatedAt": "2026-08-25T19:13:20+08:00",
+  "sourceCoverage": {
+    "sourceCount": 4,
+    "recordsBySource": {
+      "猎聘网": 7164,
+      "就业在线": 4985,
+      "青年人才就业平台": 6362,
+      "国聘": 1503
+    }
+  },
+  "deduplication": {
+    "recordCount": 20014,
+    "uniqueContentHashes": 20014,
+    "exactDuplicateGroups": 0,
+    "crossSourceDuplicateGroups": 0,
+    "duplicateRecords": 30,
+    "crossSourceDuplicateRecords": 3,
+    "recordsByGovernedStatus": {
+      "unique": 19984,
+      "duplicate_url_within_source": 27,
+      "exact_content_cross_source": 3
+    },
+    "method": "content_hash plus governed posting_dedup_key"
+  },
+  "timeLagAndNoise": {
+    "graphEligible": 20014,
+    "monthlyEligible": 10022,
+    "annualEligible": 16385,
+    "monthlyQuarantined": 9992,
+    "method": "date precision quarantine, minimum sample gate, empirical Bayes smoothing and robust weighted forecast"
+  },
+  "newRoleValidation": {
+    "candidateCount": 13,
+    "singleSourceRuleCandidateCount": 34,
+    "crossSourceRuleCandidateCount": 13,
+    "crossSourceNoiseReduction": 61.76,
+    "allCrossSource": true,
+    "allHavePostingEvidence": true,
+    "evidenceUrlCoverage": 100.0,
+    "boundary": "candidate discovery, not official occupation recognition"
+  },
+  "abilityChangeValidation": {
+    "roleCount": 17,
+    "changeItemCount": 73,
+    "allComparisonEligible": true
+  },
+  "hallucinationGuard": {
+    "candidateFactsWithSourceRecord": 100.0,
+    "policy": "unsupported facts remain pending; only human-reviewed versions can be published"
+  }
+}

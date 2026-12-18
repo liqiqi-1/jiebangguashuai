@@ -1,0 +1,110 @@
+{
+  "generatedAt": "2026-08-25T19:19:10+08:00",
+  "suite": "acceptance-20260825-v04",
+  "jdFields": {
+    "generatedAt": "2026-08-22T18:49:23+08:00",
+    "suite": "jd-field-gold-20260822",
+    "samples": 120,
+    "fields": {
+      "title": {
+        "support": 120,
+        "correct": 120,
+        "unknown": 0,
+        "exactAccuracy": 100.0
+      },
+      "city": {
+        "support": 116,
+        "correct": 116,
+        "unknown": 4,
+        "exactAccuracy": 100.0
+      },
+      "education": {
+        "support": 117,
+        "correct": 115,
+        "unknown": 0,
+        "exactAccuracy": 98.29
+      },
+      "experienceMinYears": {
+        "support": 25,
+        "correct": 25,
+        "unknown": 94,
+        "exactAccuracy": 100.0
+      },
+      "experienceMaxYears": {
+        "support": 25,
+        "correct": 25,
+        "unknown": 95,
+        "exactAccuracy": 100.0
+      },
+      "salaryMonthlyMin": {
+        "support": 97,
+        "correct": 95,
+        "unknown": 21,
+        "exactAccuracy": 97.94
+      },
+      "salaryMonthlyMax": {
+        "support": 97,
+        "correct": 95,
+        "unknown": 21,
+        "exactAccuracy": 97.94
+      },
+      "responsibilitiesPresent": {
+        "support": 120,
+        "correct": 118,
+        "unknown": 0,
+        "exactAccuracy": 98.33
+      }
+    },
+    "fieldComparisons": 717,
+    "fieldExactAccuracy": 98.88,
+    "errorCount": 16,
+    "provenance": "record_id-linked standardized recruitment data plus original real JD text; missing evidence is abstention, not a guessed value",
+    "threshold": 90.0,
+    "passed": true
+  },
+  "resumeExtraction": {
+    "precision": 95.43,
+    "recall": 100.0,
+    "f1": 97.66,
+    "tp": 1484,
+    "fp": 71,
+    "fn": 0,
+    "samples": 120,
+    "distinctTargetRoles": 120,
+    "synthetic": true,
+    "privacyPreserving": true
+  },
+  "matching": {
+    "samples": 120,
+    "distinctTargetRoles": 120,
+    "families": 8,
+    "catalogCandidateCount": 159,
+    "top1Accuracy": 93.33,
+    "top3Accuracy": 100.0,
+    "meanReciprocalRank": 96.67,
+    "candidateScope": "full_governed_catalog_distinct_skill_profiles",
+    "targetTitleLeakage": false,
+    "algorithmVersion": "recommend-v2-tfidf-evidence"
+  },
+  "thresholds": {
+    "jdFieldExact": 90,
+    "resumeSkillF1": 90,
+    "matchingTop1": 90
+  },
+  "passed": {
+    "jdFieldExact": true,
+    "resumeSkillF1": true,
+    "matchingTop1": true
+  },
+  "method": [
+    "JD uses the immutable-record-id 120 real JD supported-field gold evaluation.",
+    "Resume texts contain no target title, target family, name, phone, address, gender or employer history.",
+    "Every sample is ranked against the full governed catalogue of distinct skill profiles.",
+    "Targets are selected by deterministic family-balanced traversal, not by post-result cherry-picking."
+  ],
+  "limitations": [
+    "Resume samples are synthetic and explicitly marked; a real anonymized double-blind resume set remains a separate external validation task.",
+    "Matching accuracy measures role retrieval from declared skills and does not imply hiring suitability.",
+    "JD exact accuracy is micro-averaged over fields with source evidence; unknown fields are reported separately."
+  ]
+}

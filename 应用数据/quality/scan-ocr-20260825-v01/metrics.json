@@ -1,0 +1,23 @@
+{
+  "suite": "scan-ocr-20260825-v01",
+  "generatedAt": "2026-08-25T19:19:31+08:00",
+  "samples": 24,
+  "engines": [
+    "windows-media-ocr"
+  ],
+  "averageCharacterSimilarity": 96.76,
+  "resumeSkillExtraction": {
+    "precision": 96.41,
+    "recall": 89.12,
+    "f1": 92.62,
+    "tp": 295,
+    "fp": 11,
+    "fn": 36
+  },
+  "thresholds": {
+    "characterSimilarity": 85,
+    "resumeSkillF1": 90
+  },
+  "passed": true,
+  "method": "raster-only PDFs rendered at A4 resolution and parsed through the production OCR fallback"
+}

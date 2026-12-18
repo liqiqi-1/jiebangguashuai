@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-08-25T19:19:31+08:00",
+  "status": "PASS",
+  "source": "live_neo4j_read_only_check",
+  "graph": {
+    "jobCount": 983,
+    "postingCount": 20014,
+    "skillCount": 3695,
+    "snapshotCount": 114257,
+    "timePeriodCount": 67,
+    "nodeCount": 141152,
+    "relationCount": 312288
+  },
+  "integrity": {
+    "jobDuplicateKeys": 0,
+    "jobMissingKeys": 0,
+    "skillDuplicateKeys": 0,
+    "skillMissingKeys": 0,
+    "postingWithoutRole": 0,
+    "invalidRequiredSkillRelations": 0,
+    "primaryKeysUnique": true,
+    "relationshipsComplete": true
+  },
+  "difference": {
+    "nodes": 0,
+    "relationships": 0
+  },
+  "coverage": {
+    "source": "coverage.py --branch --source=app",
+    "coverage": 76.73,
+    "threshold": 60.0,
+    "passed": true,
+    "json": "D:\\codex_workspace\\揭榜挂帅\\例示\\分享交付\\职能洞察-本地部署包-20260814\\应用数据\\quality\\coverage-20260825\\coverage.json"
+  },
+  "notes": [
+    "Counts are queried from the running Neo4j database and are not inferred from a dump filename.",
+    "Coverage is generated from the backend test suite and includes branch coverage."
+  ]
+}

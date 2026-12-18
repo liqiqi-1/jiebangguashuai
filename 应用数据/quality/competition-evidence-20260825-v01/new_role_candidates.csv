@@ -1,0 +1,14 @@
+﻿role_name,job_category,first_seen,latest_seen,posting_count,source_count,active_month_count,signal_score,evidence_grade,source_type,algorithm_version,candidate_reason,evidence_record_count,validation_boundary
+模拟芯片设计工程师,工业互联网/物联网/集成电路,2026-01,2026-07,20,2,2,80.0,B,governed_job_postings,new-role-signal-v2,recent_first_seen_cross_source_skill_supported,20,newly_observed_market_role_candidate_not_official_occupation
+半导体设备工程师,工业互联网/物联网/集成电路,2026-05,2026-07,11,3,3,84.5,A,governed_job_postings,new-role-signal-v2,recent_first_seen_cross_source_skill_supported,11,newly_observed_market_role_candidate_not_official_occupation
+网络安全专家,网络与数据安全/运维合规,2026-02,2026-07,9,2,5,80.2,B,governed_job_postings,new-role-signal-v2,recent_first_seen_cross_source_skill_supported,9,newly_observed_market_role_candidate_not_official_occupation
+嵌入式工程师,工业互联网/物联网/集成电路,2026-04,2026-07,7,3,3,80.5,B,governed_job_postings,new-role-signal-v2,recent_first_seen_cross_source_skill_supported,7,newly_observed_market_role_candidate_not_official_occupation
+芯片ATE测试,工业互联网/物联网/集成电路,2026-05,2026-07,7,2,2,70.5,B,governed_job_postings,new-role-signal-v2,recent_first_seen_cross_source_skill_supported,7,newly_observed_market_role_candidate_not_official_occupation
+芯片验证工程师,工业互联网/物联网/集成电路,2026-01,2026-07,7,2,2,70.5,B,governed_job_postings,new-role-signal-v2,recent_first_seen_cross_source_skill_supported,7,newly_observed_market_role_candidate_not_official_occupation
+AI技术专家,工业互联网/物联网/集成电路,2026-04,2026-07,6,3,3,79.2,B,governed_job_postings,new-role-signal-v2,recent_first_seen_cross_source_skill_supported,6,newly_observed_market_role_candidate_not_official_occupation
+销售总监(汽车工业互联网),工业互联网/物联网/集成电路,2026-05,2026-07,6,2,2,69.2,B,governed_job_postings,new-role-signal-v2,recent_first_seen_cross_source_skill_supported,6,newly_observed_market_role_candidate_not_official_occupation
+信息安全专员,网络与数据安全/运维合规,2026-04,2026-07,5,2,4,75.2,B,governed_job_postings,new-role-signal-v2,recent_first_seen_cross_source_skill_supported,5,newly_observed_market_role_candidate_not_official_occupation
+工业互联网平台负责人,工业互联网/物联网/集成电路,2026-07,2026-07,5,2,1,63.9,B-,governed_job_postings,new-role-signal-v2,recent_first_seen_cross_source_skill_supported,5,newly_observed_market_role_candidate_not_official_occupation
+数据安全主任工程师,网络与数据安全/运维合规,2026-04,2026-07,5,2,3,71.4,B,governed_job_postings,new-role-signal-v2,recent_first_seen_cross_source_skill_supported,5,newly_observed_market_role_candidate_not_official_occupation
+机器学习实习生,人工智能/大数据/云计算,2026-04,2026-07,5,2,2,67.7,B,governed_job_postings,new-role-signal-v2,recent_first_seen_cross_source_skill_supported,5,newly_observed_market_role_candidate_not_official_occupation
+算法研发工程师,人工智能/大数据/云计算,2026-06,2026-07,5,2,2,67.7,B,governed_job_postings,new-role-signal-v2,recent_first_seen_cross_source_skill_supported,5,newly_observed_market_role_candidate_not_official_occupation

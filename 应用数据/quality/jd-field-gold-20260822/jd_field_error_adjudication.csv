@@ -1,0 +1,17 @@
+﻿record_id,field,expected,predicted,source_url
+f8d5e39f8b7cc318,experienceMinYears,,2.0,https://www.liepin.com/lptjob/83652461
+b474b06276f782b2,education,其他/未知,,https://qnrc.newjobs.com.cn/positionDetail?id=fd5cb1e4c2377bbe35e2e9bf14661d3d
+f9e776137b30dab4,education,其他/未知,,https://qnrc.newjobs.com.cn/positionDetail?id=255c0d99ff1d4784d8e906338ee7892e
+22be95fd05a860b6,salaryMonthlyMin,,160000.0,https://qnrc.newjobs.com.cn/positionDetail?id=8f3bb5ba854afb8e0792d55f278c0c57
+22be95fd05a860b6,salaryMonthlyMax,,200000.0,https://qnrc.newjobs.com.cn/positionDetail?id=8f3bb5ba854afb8e0792d55f278c0c57
+af1cc55649bf92f7,salaryMonthlyMin,20000.0,40000.0,https://www.jobonline.cn/positionDetail?id=2067159939742711810
+af1cc55649bf92f7,salaryMonthlyMax,40000.0,20000.0,https://www.jobonline.cn/positionDetail?id=2067159939742711810
+dd50e557fc6b2260,responsibilitiesPresent,True,False,https://www.jobonline.cn/positionDetail?id=1942495373462364163
+4a0de45ef71e6576,responsibilitiesPresent,True,False,https://www.jobonline.cn/positionDetail?id=2047848872096972804
+97452b4246cc3918,salaryMonthlyMin,40000.0,50000.0,https://www.jobonline.cn/positionDetail?id=2060635781177032707
+97452b4246cc3918,salaryMonthlyMax,50000.0,40000.0,https://www.jobonline.cn/positionDetail?id=2060635781177032707
+ab04d2e5a4e711b2,education,,本科,https://www.iguopin.com/job/detail?id=162653004871240587
+111630bbbca466ec,education,,硕士,https://www.iguopin.com/job/detail?id=189677767187499497
+03e3921793edba69,salaryMonthlyMin,,3000.0,https://www.iguopin.com/job/detail?id=208487544701060502
+03e3921793edba69,salaryMonthlyMax,,3000.0,https://www.iguopin.com/job/detail?id=208487544701060502
+832dd67c1a9877b2,education,,本科,https://www.iguopin.com/job/detail?id=163817609144306940

@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-08-22T18:49:23+08:00",
+  "suite": "jd-field-gold-20260822",
+  "samples": 120,
+  "fields": {
+    "title": {
+      "support": 120,
+      "correct": 120,
+      "unknown": 0,
+      "exactAccuracy": 100.0
+    },
+    "city": {
+      "support": 116,
+      "correct": 116,
+      "unknown": 4,
+      "exactAccuracy": 100.0
+    },
+    "education": {
+      "support": 117,
+      "correct": 115,
+      "unknown": 0,
+      "exactAccuracy": 98.29
+    },
+    "experienceMinYears": {
+      "support": 25,
+      "correct": 25,
+      "unknown": 94,
+      "exactAccuracy": 100.0
+    },
+    "experienceMaxYears": {
+      "support": 25,
+      "correct": 25,
+      "unknown": 95,
+      "exactAccuracy": 100.0
+    },
+    "salaryMonthlyMin": {
+      "support": 97,
+      "correct": 95,
+      "unknown": 21,
+      "exactAccuracy": 97.94
+    },
+    "salaryMonthlyMax": {
+      "support": 97,
+      "correct": 95,
+      "unknown": 21,
+      "exactAccuracy": 97.94
+    },
+    "responsibilitiesPresent": {
+      "support": 120,
+      "correct": 118,
+      "unknown": 0,
+      "exactAccuracy": 98.33
+    }
+  },
+  "fieldComparisons": 717,
+  "fieldExactAccuracy": 98.88,
+  "errorCount": 16,
+  "provenance": "record_id-linked standardized recruitment data plus original real JD text; missing evidence is abstention, not a guessed value",
+  "threshold": 90.0,
+  "passed": true
+}
